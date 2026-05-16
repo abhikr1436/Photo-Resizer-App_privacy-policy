@@ -1,53 +1,44 @@
-Privacy Policy for Photo Resizer App
-Effective Date: 13 May 2026
+# Privacy Policy for Photo Resizer: Compressor and Inflator
 
-Abhijeet Kumar ("we," "us," or "our") built the Photo Resizer App app as an Ad-Supported application. This SERVICE is provided by Abhijeet Kumar at no cost and is intended for use as is.
+**Effective Date:** May 24, 2024
 
-This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
+Welcome to **Photo Resizer: Compressor and Inflator** ("we," "our," or "the App"). We are committed to protecting your privacy. This Privacy Policy explains how we handle your information.
 
-If you choose to use our Service, then you agree to the collection and use of information in relation to this policy.
+## 1. Information We Collect
 
-1. Information Collection and Use
-Local Image Processing
-Our app requires access to your device's storage (files and media) to allow you to select, resize, and save photos. All image processing (resizing, compressing, and inflating) is performed locally on your device. We do not upload, store, or share your photos to any external servers. Your photos remain completely private to you.
+### A. Personal Information
+We do **not** collect any personally identifiable information (PII) such as your name, email address, phone number, or physical address.
 
-Device Permissions
-To function correctly, the app requests the following permissions:
+### B. Media and Files
+The App requires access to your device's gallery to pick images for resizing and compression.
+- **Local Processing:** All image processing (resizing, compressing, and inflating) is performed **locally on your device**. 
+- **No Uploads:** Your photos are never uploaded to our servers or any third-party cloud storage.
+- **Temporary Storage:** The App may use temporary cache files to process images, which are cleared or overwritten during use.
 
-Storage Access (READ_EXTERNAL_STORAGE, READ_MEDIA_IMAGES): To allow you to pick a photo from your gallery.
+### C. Permissions Used
+- **READ_EXTERNAL_STORAGE / READ_MEDIA_IMAGES:** To allow you to select photos for processing.
+- **WRITE_EXTERNAL_STORAGE:** To save the processed images to your device gallery (on supported Android versions).
+- **INTERNET:** Required for displaying advertisements and basic app functionality.
 
-Write Access (WRITE_EXTERNAL_STORAGE): To allow you to save the processed, resized image back to your gallery.
+## 2. Third-Party Services
+The App uses third-party services that may collect information used to identify you:
 
-Internet Access (INTERNET): To serve advertisements through our third-party ad provider.
+### A. Google AdMob
+We use Google AdMob to display advertisements. AdMob may collect and use data such as:
+- Advertising ID (AAID)
+- Device information and logs
+- Location information (if enabled)
+For more details, please visit: [Google's Privacy Policy](https://policies.google.com/privacy)
 
-2. Third-Party Services and Advertising
-We use third-party services that may collect information used to identify you to serve personalized advertisements. The app uses Google AdMob to display banner and full-screen ads.
+## 3. Data Security
+Since the App processes your images locally, your data remains under your control. We do not store your images or data on any external servers.
 
-These third-party providers use cookies, device identifiers, and similar technologies to serve ads based on your prior use of our app or other apps/websites.
+## 4. Children's Privacy
+Our App does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13.
 
-For more information on how Google collects and uses your data, please review the privacy policies of the third-party service providers used by the app:
+## 5. Changes to This Privacy Policy
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
 
-Google Privacy Policy: https://policies.google.com/privacy
-
-Google Play Services: https://policies.google.com/privacy
-
-Google AdMob & AdSense Policies: https://support.google.com/admob/answer/6128543
-
-3. Log Data
-We want to inform you that whenever you use our Service, in a case of an error in the app, we collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.  
-
-4. Security
-We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.  
-
-5. Links to Other Sites
-This Service may contain advertisements that link to other sites. If you click on a third-party ad link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
-
-6. Children’s Privacy
-These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.  
-
-7. Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.  
-
-8. Contact Us
+## 6. Contact Us
 If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
-abhikr.1436@gmail.com
+**Email:** abhijeetkumar.workonly@gmail.com
